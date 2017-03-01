@@ -1,0 +1,1 @@
+![TOP 1](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwjwtpLw5rXSAhUCeSYKHdgWBEkQjRwIBw&url=http%3A%2F%2Fwallpaperweb.org%2Fwallpaper%2Fgames%2Ftales-of-pirates_35103.htm&psig=AFQjCNGtvJpFRL-5S3dK28evY3OccTNgTw&ust=1488474789119839)Welcome to the Images wiki!
